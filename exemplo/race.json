@@ -1,0 +1,13 @@
+{
+  "races": [
+    {"race": "Harbor Sprint", "swim_km": 0.75, "bike_km": 20, "run_km": 5,
+     "swim_min_km": 18, "bike_kmh": 32, "run_min_km": 4.6,
+     "t1_min": 1.8, "t2_min": 1.2, "weight_kg": 72, "temp_c": 24, "goal_min": 75},
+    {"race": "Lakeside Olympic", "swim_km": 1.5, "bike_km": 40, "run_km": 10,
+     "swim_min_km": 19, "bike_kmh": 33.5, "run_min_km": 4.9,
+     "t1_min": 2.4, "t2_min": 1.6, "weight_kg": 72, "temp_c": 27, "goal_min": 150},
+    {"race": "Iron Coast Half", "swim_km": 1.9, "bike_km": 90, "run_km": 21.1,
+     "swim_min_km": 20, "bike_kmh": 34, "run_min_km": 5.3,
+     "t1_min": 3.5, "t2_min": 2.5, "weight_kg": 72, "temp_c": 29, "goal_min": 330}
+  ]
+}
